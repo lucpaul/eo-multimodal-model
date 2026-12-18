@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Data & Model Weights (EO specific)
+data/
+*.tif
+*.tiff
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.nc
+*.ckpt
+*.pth
+*.bin
+*.onnx
+
+# IDEs
+.vscode/
+.idea/
+
+# Env
+.env
